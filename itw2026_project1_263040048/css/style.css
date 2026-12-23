@@ -10,18 +10,19 @@
 body {
     font-family: Arial, sans-serif;
     color: #222;
-    background: #fff;
+    background: #4a575e;
     line-height: 1.6;
 }
 
 header {
     padding: 20px 8%;
-    background: #0c6098;
-    position: fixed;
+    background: linear-gradient(to right, #3884a8, #0040ca);
+    position: sticky;
     top: 0;
     left: 0;
     right: 0;
     z-index: 1000;
+    border-radius: 50px;
 }
 
 nav {
@@ -152,14 +153,15 @@ section h2 {
 /* Footer */
 footer {
     padding: 20px;
-    background: #0c6098;
+    background: linear-gradient(to right, #3884a8, #0040ca);
     color: white;
     text-align: center;
-    position: fixed;
+    position: sticky;
     bottom: 0;
     left: 0;
     right: 0;
     z-index: 1000;
+    border-radius: 50px;
 }
 
 /* Tampilan HP */
